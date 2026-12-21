@@ -1,6 +1,6 @@
 {
-  "name": "andri-ai",
-  "version": "1.0.0",
+  "name": "andri-ai-demo",
+  "version": "1.2.0",
   "private": true,
   "type": "module",
   "scripts": {
