@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#09090c">
+  <meta name="description" content="Andri AI — asisten AI pribadi">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/style.css">
+  <title>Andri AI</title>
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <div class="brand"><div class="logo">A</div><div><b>ANDRI <i>AI</i></b><small>Asisten AI pribadimu</small></div></div>
+      <button class="icon-btn" id="newChat" aria-label="Percakapan baru">＋</button>
+    </header>
+    <main id="main">
+      <section class="welcome" id="welcome">
+        <div class="orb"><div class="robot">✦</div></div>
+        <p class="eyebrow">SMART • FAST • POWERFUL</p>
+        <h1>Halo! Ada yang bisa<br><span>Andri AI</span> bantu?</h1>
+        <p class="sub">Tanyakan apa saja. Kita cari jawabannya bersama.</p>
+        <div class="suggestions">
+          <button data-prompt="Jelaskan sesuatu dengan sederhana">✦ Jelaskan sesuatu</button>
+          <button data-prompt="Bantu aku menulis teks yang bagus">✎ Buat tulisan</button>
+          <button data-prompt="Bantu aku memahami coding">⌘ Belajar coding</button>
+          <button data-prompt="Beri aku ide kreatif">◇ Cari ide</button>
+        </div>
+      </section>
+      <section id="chat" class="chat" aria-live="polite"></section>
+    </main>
+    <form id="composer" class="composer">
+      <textarea id="message" rows="1" placeholder="Tanyakan sesuatu kepada Andri AI..." maxlength="8000"></textarea>
+      <button id="send" type="submit" aria-label="Kirim">➤</button>
+    </form>
+    <footer><span class="dot"></span> ANDRI AI <span>•</span> Siap membantu</footer>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
